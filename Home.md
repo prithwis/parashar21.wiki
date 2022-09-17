@@ -8,7 +8,7 @@ Horoscope data is provided in the form of a [CSV file](https://github.com/prithw
 **Gender,Voc1_Cat,Voc1_Det,Voc2_Cat,Voc2_Det,Voc3_Cat,Voc3_Det,DoB_Day,DoB_Mon,DoB_Year,DoB_Time,TZ_Off,TZ_OffHours,PoB_Lat,PoB_Lon,TZ_Name,TZ_Type,Name** <br>
 where the column names are self-explanatory. The 3 Vocation Categories (and accompanying details) are strictly for documentation purposes and are not used for any computation. They can be used to store any text information about the person. This CSV file is converted into a Pandas dataframe for subsequent processing <br> <br>
 One or more rows of the CSV file are processed to create the basic horoscope consisting of the Longitudes of the grahas and their Retrograde status. This is done with the [Python version](https://pypi.org/project/pyswisseph/) of the [Swiss Ephemeris](https://www.astro.com/swisseph/swephinfo_e.htm) software, as documented [here](https://www.astro.com/swisseph/swephprg.htm) using the user-defined functions in the library [p21swe.py](https://github.com/prithwis/parashar21/wiki/p21swe.py). <br> <br>
-In case the Swiss Ephemeris software is no more available, this component of the software must be rebuilt.
+In case the Swiss Ephemeris software is no more available, or undergoes changes that are not backward compatible, then this component of the software must be rebuilt.
 
 
 
