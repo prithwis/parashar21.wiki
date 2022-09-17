@@ -11,7 +11,8 @@ One or more rows of the CSV file are processed to create the basic horoscope con
 This module defines a basic horoscope in terms of the Longitude and Retrograde status of Grahas and of the Lagna, as captured in two Python dictonaries GLon, GRet.  In case the Swiss Ephemeris software is no more available, or undergoes changes that are not backward compatible, then this component of the software must be rebuilt, to generate GLon, GRet.
 
 ## 2 Create JSON Object
-The basic horoscope created in the previous step is converted into a JSON object whose structure is described in selcond variable in the [p21.py](https://github.com/prithwis/parashar21/wiki/p21.py) file 
+The basic horoscope created in the previous step is converted into a JSON object whose structure is described in _selCols_ variable in the [p21.py](https://github.com/prithwis/parashar21/wiki/p21.py) file. This object, or a collection of similar objects, will be stored in a MongoDB file and retrieved. <br> <br>
+JSON object is built up by adding appending dictionaries to a base dictionary called p21.chart. through successive functions defined in the p21utils.py
 
 
 
