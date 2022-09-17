@@ -1,1 +1,1 @@
-[http://parashar21.blogspot.com](http://parashar21.blogspot.com)
+Maintained by [Prithwis Mukerjee](https://www.linkedin.com/in/prithwis/) or [Yantrajaal](http://www.yantrajaal.com)
