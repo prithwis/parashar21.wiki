@@ -10,12 +10,7 @@ where the column names are self-explanatory. The 3 Vocation Categories (and acco
 One or more rows of the CSV file are processed to create the basic horoscope consisting of the Longitudes of the grahas and their Retrograde status. This is done with the [Python version](https://pypi.org/project/pyswisseph/) of the [Swiss Ephemeris](https://www.astro.com/swisseph/swephinfo_e.htm) software, as documented [here](https://www.astro.com/swisseph/swephprg.htm) using the user-defined functions in the library [p21swe.py](https://github.com/prithwis/parashar21/wiki/p21swe.py). <br> <br>
 This module defines a basic horoscope in terms of the Longitude and Retrograde status of Grahas and of the Lagna, as captured in two Python dictonaries GLon, GRet.  In case the Swiss Ephemeris software is no more available, or undergoes changes that are not backward compatible, then this component of the software must be rebuilt, to generate GLon, GRet.
 
-## 2 Create JSON Object
-The basic horoscope created in the previous step is converted into a JSON object whose structure is described in _selCols_ variable in the [p21.py](https://github.com/prithwis/parashar21/wiki/p21.py) file. This object, or a collection of similar objects, will be stored in a MongoDB file and retrieved. <br> <br>
-JSON object is built up by adding appending dictionaries to a base dictionary called _p21.chart_. through successive functions defined in the [p21utils.py](https://github.com/prithwis/parashar21/wiki/p21utils.py). <br><br>
+## 2 Determine Position / Aspect / Conjunct (PAC)
+The basic horoscope created in the previous step is used to determine more detailed positions, aspects and conjuncts. These are stored as dictionary _p21.chart_ and then as JSON object whose structure is described in _selCols_ variable in the [p21.py](https://github.com/prithwis/parashar21/wiki/p21.py) file. This object, or a collection of similar objects, will be stored in a MongoDB file and retrieved. <br> <br>
+The _p21.chart_ dictionary is built up by adding or appending additional dictionaries to a base dictionary called _p21.chart_ through successive functions defined in the [p21utils.py](https://github.com/prithwis/parashar21/wiki/p21utils.py). <br><br>
 Once the _p21.chart_ dictionary is complete, it is stored as a JSON object in a file, that is then imported into a local or remote MongoDB database.
-
-
-
-
-
