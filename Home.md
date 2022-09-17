@@ -13,4 +13,7 @@ This module defines a basic horoscope in terms of the Longitude and Retrograde s
 ## 2 Determine Position / Aspect / Conjunct (PAC)
 The basic horoscope created in the previous step is used to determine more detailed positions, aspects and conjuncts. These are stored as dictionary _p21.chart_ and then as JSON object whose structure is described in _selCols_ variable in the [p21.py](https://github.com/prithwis/parashar21/wiki/p21.py) file. This object, or a collection of similar objects, will be stored in a MongoDB file and retrieved. <br> <br>
 The _p21.chart_ dictionary is built up by adding or appending additional dictionaries to a base dictionary called _p21.chart_ through successive functions defined in the [p21utils.py](https://github.com/prithwis/parashar21/wiki/p21utils.py). <br><br>
-Once the _p21.chart_ dictionary is complete, it is stored as a JSON object in a file, that is then imported into a local or remote MongoDB database.
+Once the _p21.chart_ dictionary is complete, it is stored in a JSON file
+
+## 3 Load into MongoDB
+The JSON file that is created in the previous step is next loaded into a MongoDB database. This could be a local database or a remote, hosted database for which login credentials are required.
