@@ -1,1 +1,1 @@
-Maintained by [Prithwis Mukerjee](https://www.linkedin.com/in/prithwis/) or [Yantrajaal](http://www.yantrajaal.com)
+Maintained by [Prithwis Mukerjee](https://www.linkedin.com/in/prithwis/) of [Yantrajaal](http://www.yantrajaal.com)
