@@ -16,4 +16,4 @@ The _p21.chart_ dictionary is built up by adding or appending additional diction
 Once the _p21.chart_ dictionary is complete, it is stored in a JSON file
 
 ## 3 Load into MongoDB
-The JSON file that is created in the previous step is next loaded into a MongoDB database. This could be a local database or a remote, hosted database for which login credentials are required.
+The JSON file that is created in the previous step is next loaded into a MongoDB database. This could be a local database or a remote, hosted database for which login credentials are required. Steps 1 - 3 are implemented in the Google Colab Notebook, [P21_45_01_Cast_Load.ipynb](https://github.com/prithwis/parashar21/blob/main/P21_45_01_Cast_Load.ipynb) However, the credentials used in this demo are stored in the author's private G-Drive and cannot be used by public users, who need to have their own credentials
