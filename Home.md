@@ -2,7 +2,7 @@
 # Overview
 Parashar21 is scheme to store horoscope chart data, not just as an image, but in a manner that can retrieved on the basis of one or more conditions. The conditions include but are not limited to _aspects, conjuncts, exaltations, debilitations_ of grahas (or planets) and bhavs (or houses) as defined in Hindu astrology. Since these qualities or features of the horoscope chart are being stored, the same can be used to detect the presence of specific _Yogs_ as well. The motivation behind this project is articulated in this LinkedIn article [Astrology - An application of Data Science](https://www.linkedin.com/pulse/astrology-an-application-data-science-prithwis-mukerjee/).
 # Components
-Given the complexity of the exercise, we have tried to break up the project into a set of reasonably independent modules that are explained below. Data is exchanged across these modules using global variable stored in py21.py.
+Given the complexity of the exercise, we have tried to break up the project into a set of reasonably independent modules that are explained below. Data is exchanged across these modules using global variable stored in [py21.py](https://github.com/prithwis/parashar21/wiki/p21.py).
 ## 1 Cast Horoscope Chart
 Horoscope data is provided in the form of a [CSV file](https://github.com/prithwis/parashar21/blob/main/data/Test5Data.txt) with the following columns: <br>
 **Gender,Voc1_Cat,Voc1_Det,Voc2_Cat,Voc2_Det,Voc3_Cat,Voc3_Det,DoB_Day,DoB_Mon,DoB_Year,DoB_Time,TZ_Off,TZ_OffHours,PoB_Lat,PoB_Lon,TZ_Name,TZ_Type,Name** <br>
