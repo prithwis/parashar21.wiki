@@ -3,6 +3,24 @@ This file holds most of the major functions required to convert the basic horosc
 The longitude of a Graha is converted into the Rashi of the chart where it resides. The logic changes depending on whether we are working with _p21.ChartType_ = 'Rashi' or 'Navamsa'. Parameter x is a tuple consisting of Graha Name and Longitude from list derived from the dictionary _p21.GLon_.
 ## R11_LocateGrahaInRashi()
 Creates a dictionary _p21.GRashiN_ that stores the Rashi number for each Graha as determined by the Long2Rashi() function.
+## C10_DetermineBhavs()
+Determines and stores the Bhava in list BhavN. For example, BhavN[1] has Rashi Number corresponding to First Bhav and BhavA[2] has the Rashi name 
+corresponding to Second Bhava
+## C11_DetermineLord()
+Determines the Lord of each Bhava. Determines the Rashi number where each Lord resides. Determines the Rashi name where each Lord resides.
+## C12_BhavOfGraha_Lord()
+First Determines the Bhava where Each planet resides. Lagna always resides in First Bhava. Then Determines the Bhav where each Lord resides.
+## C21_DeterminePositions()
+Calls a number of other functions to determine whether <br>
+**C21A_checkGexa(x,level = 'low')** : Graha is exalted. There is a low precision determination and high precision determination. Default is Low<br>
+**C21B_checkLexa(x)** : Lord is exalted <br>
+**C21C_checkGdeb(x, level = 'low')** : Graha is debilitated <br> 
+**C21D_checkLdeb(x)**: Lord is debilitated <br>
+**C21E_checkm3G(x)** : Present in MoonTrikon position <br>
+**C21F_checkOwnHG(x)** : Present in Own House or Not <br>
+**C21G_checkfen(x,Z)** : Present in Friend, Enemy, Neutral house <br>
+Creates a dictionary _p21.Positions_ that is appended to the _p21.chart_ dictionary
+
 ## Utility Functions
 Here is list of functions that are used in other functions to carry out housekeeping work<br>
 **appendDict(d1,d2)** : Append one dictionary to another<br>
