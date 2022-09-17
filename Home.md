@@ -7,7 +7,7 @@ Given the complexity of the exercise, we have tried to break up the project into
 Horoscope data is provided in the form of a [CSV file](https://github.com/prithwis/parashar21/blob/main/data/Test5Data.txt) with the following columns: <br>
 **Gender,Voc1_Cat,Voc1_Det,Voc2_Cat,Voc2_Det,Voc3_Cat,Voc3_Det,DoB_Day,DoB_Mon,DoB_Year,DoB_Time,TZ_Off,TZ_OffHours,PoB_Lat,PoB_Lon,TZ_Name,TZ_Type,Name** <br>
 where the column names are self-explanatory. The 3 Vocation Categories (and accompanying details) are strictly for documentation purposes and are not used for any computation. They can be used to store any text information about the person. This CSV file is converted into a Pandas dataframe for subsequent processing <br> <br>
-One or more rows of the CSV file are processed to create the basic horoscope consisting of the Longitudes of the grahas and their Retrograde status. This is done with the [Python version](https://pypi.org/project/pyswisseph/) of the [Swiss Ephemeris](https://www.astro.com/swisseph/swephinfo_e.htm) software using the user-defined functions in the library p21swe.py written as per this [documentation](https://www.astro.com/swisseph/swephprg.htm). <br>
+One or more rows of the CSV file are processed to create the basic horoscope consisting of the Longitudes of the grahas and their Retrograde status. This is done with the [Python version](https://pypi.org/project/pyswisseph/) of the [Swiss Ephemeris](https://www.astro.com/swisseph/swephinfo_e.htm) software, as documented [here](https://www.astro.com/swisseph/swephprg.htm) using the user-defined functions in the library [p21swe.py](https://github.com/prithwis/parashar21/wiki/p21swe.py). <br>
 
 
 
