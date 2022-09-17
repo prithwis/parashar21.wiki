@@ -10,8 +10,8 @@ where the column names are self-explanatory. The 3 Vocation Categories (and acco
 One or more rows of the CSV file are processed to create the basic horoscope consisting of the Longitudes of the grahas and their Retrograde status. This is done with the [Python version](https://pypi.org/project/pyswisseph/) of the [Swiss Ephemeris](https://www.astro.com/swisseph/swephinfo_e.htm) software, as documented [here](https://www.astro.com/swisseph/swephprg.htm) using the user-defined functions in the library [p21swe.py](https://github.com/prithwis/parashar21/wiki/p21swe.py). <br> <br>
 This module defines a basic horoscope in terms of the Longitude and Retrograde status of Grahas and of the Lagna, as captured in two Python dictonaries GLon, GRet.  In case the Swiss Ephemeris software is no more available, or undergoes changes that are not backward compatible, then this component of the software must be rebuilt, to generate GLon, GRet.
 
-## Transform Horoscope into JSON Object
-The basic horoscope created in the previous step is converted into a JSON object 
+## 2 Create JSON Object
+The basic horoscope created in the previous step is converted into a JSON object whose structure is described in selcond variable in the [p21.py](https://github.com/prithwis/parashar21/wiki/p21.py) file 
 
 
 
