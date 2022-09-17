@@ -12,7 +12,8 @@ This module defines a basic horoscope in terms of the Longitude and Retrograde s
 
 ## 2 Create JSON Object
 The basic horoscope created in the previous step is converted into a JSON object whose structure is described in _selCols_ variable in the [p21.py](https://github.com/prithwis/parashar21/wiki/p21.py) file. This object, or a collection of similar objects, will be stored in a MongoDB file and retrieved. <br> <br>
-JSON object is built up by adding appending dictionaries to a base dictionary called p21.chart. through successive functions defined in the p21utils.py
+JSON object is built up by adding appending dictionaries to a base dictionary called _p21.chart_. through successive functions defined in the [p21utils.py](https://github.com/prithwis/parashar21/wiki/p21utils.py). <br><br>
+Once the _p21.chart_ dictionary is complete, it is stored as a JSON object in a file, that is then imported into a local or remote MongoDB database.
 
 
 
