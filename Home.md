@@ -16,4 +16,13 @@ The _p21.chart_ dictionary is built up by adding or appending additional diction
 Once the _p21.chart_ dictionary is complete, it is stored in a JSON file
 
 ## 3 Load into MongoDB
-The JSON file that is created in the previous step is next loaded into a MongoDB database. This could be a local database or a remote, hosted database for which login credentials are required. Steps 1 - 3 are implemented in the Google Colab Notebook, [P21_45_01_Cast_Load.ipynb](https://github.com/prithwis/parashar21/blob/main/P21_45_01_Cast_Load.ipynb) However, the credentials used in this demo are stored in the author's private G-Drive and cannot be used by public users, who need to have their own credentials
+The JSON file that is created in the previous step is next loaded into a MongoDB database. This could be a local database or a remote, hosted database for which login credentials are required. Steps 1 - 3 are implemented in the Google Colab Notebook, [P21_45_01_Cast_Load.ipynb](https://github.com/prithwis/parashar21/blob/main/P21_45_01_Cast_Load.ipynb) However, the credentials used in this demo are stored in the author's private G-Drive and cannot be used by public users, who need to have their own credentials.
+
+## 4 Retrieval of Data
+Horoscopes stored as JSON objects stored in the MongoDB database can be selectively retrieved using the query features of MongoDB. 
+
+## 5 Printing Reports
+Once the horoscopes are retrieved from the MongoDB they need to be parsed so that the data recovered can be printed in human readable format. The functions required for these functions are stored in p21utilsR.py <br><br>
+Two sample programs that demonstrate this retrieval and printing function are ...
+
+
