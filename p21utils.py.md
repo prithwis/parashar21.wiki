@@ -20,6 +20,10 @@ Calls a number of other functions to determine whether <br>
 **C21F_checkOwnHG(x)** : Present in Own House or Not <br>
 **C21G_checkfen(x,Z)** : Present in Friend, Enemy, Neutral house <br>
 Creates a dictionary _p21.Positions_ that is appended to the _p21.chart_ dictionary
+## C31_DetermineAspects()
+Determines which Graha and Lord aspects other Grahas and Lords and creates a dictionary _p21.Aspects_, that is appended to the _p21.chart_ main dictionary
+## C41_DetermineConjuncts()
+Determines which Grahas and Lords are conjunct with each other and creates a dictionary _p21.Conjuncts_, that is appended to the _p21.chart_ main dictionary
 
 ## Utility Functions
 Here is list of functions that are used in other functions to carry out housekeeping work<br>
