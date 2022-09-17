@@ -1,4 +1,5 @@
-This file holds most of the major functions required to convert the basic horoscope into a rich JSON object. Some of the key functions are listed here. The rest can be deduced by looking at the code.
+This file holds most of the major functions required to convert the basic horoscope into a rich JSON object. Some of the key functions are listed here. The rest can be deduced by looking at the code. <br> <br>
+These functions implement, or rather calculate the **PAC** or **Position-Aspect-Conjunct** data that is recommended by KNRao in his book, _Learn Hindu Astrology Easily_. <br>
 ## Long2Rashi(x)
 The longitude of a Graha is converted into the Rashi of the chart where it resides. The logic changes depending on whether we are working with _p21.ChartType_ = 'Rashi' or 'Navamsa'. Parameter x is a tuple consisting of Graha Name and Longitude from list derived from the dictionary _p21.GLon_.
 ## R11_LocateGrahaInRashi()
