@@ -24,7 +24,7 @@ Horoscopes stored as JSON objects stored in the MongoDB database can be selectiv
 [p21_45_04_YogFilter](https://github.com/prithwis/parashar21/blob/main/P21_45_04_YogFilter.ipynb) demonstrates how charts with specific Yogs can be filtered out from the database
 
 ## 5 Printing Reports
-Once the horoscopes are retrieved from the MongoDB they need to be parsed so that the data recovered can be printed in human readable format. The functions required for these functions are stored in p21utilsR.py <br>
+Once the horoscopes are retrieved from the MongoDB they need to be parsed so that the data recovered can be printed in human readable format. The functions required for these functions are stored in [p21utilsR.py](https://github.com/prithwis/parashar21/wiki/p21utilsR.py) <br>
 A sample programs that demonstrate this retrieval and printing function is available at [P21_45_02_Pull_Print](https://github.com/prithwis/parashar21/blob/main/P21_45_02_Pull_Print.ipynb) This retrieves data from a remote,  hosted MongoDB instance  
 
 ## 6 Test Data
