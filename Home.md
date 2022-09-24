@@ -27,10 +27,11 @@ Horoscopes stored as JSON objects stored in the MongoDB database can be selectiv
 Once the horoscopes are retrieved from the MongoDB they need to be parsed so that the data recovered can be printed in human readable format. The functions required for these functions are stored in [p21utilsR.py](https://github.com/prithwis/parashar21/wiki/p21utilsR.py) <br>
 A sample programs that demonstrate this retrieval and printing function is available at [P21_45_02_Pull_Print](https://github.com/prithwis/parashar21/blob/main/P21_45_02_Pull_Print.ipynb) This retrieves data from a remote,  hosted MongoDB instance  
 
-## 6 Test Data
+# Test Data
 For testing purposes, we have a CSV file containing the birth data of 39663 persons sourced from [Astro Databank Wiki](https://www.astro.com/astro-databank/Main_Page). In addition to the required data on date, time, place of birth the file also contains limited information about the Vocation of the persons. <br>
 ### Limited Testing
 The notebook [P21_45_06_SingleChartDetails](https://github.com/prithwis/parashar21/blob/main/P21_45_06_SingleChart_Details.ipynb) has the birth data of a few well known Indians and can be used to cast and analyse charts for these people. Additional data can be entered here to generate charts for any other person.
+
 
 
 
