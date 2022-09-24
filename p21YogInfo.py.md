@@ -1,0 +1,4 @@
+This file holds the definitions of Yogs, that is specific combinations of interest, as sourced primarily from BV Raman's book, _Three Hundred Important Combinations_. <br>
+This data is stored as two python directories
+1. **yogInfo{}** where the key is the yogName and the value is a text string that explains the combination in human understandable format
+2. **yogCond{}** where the key is the yogName and the value is a JSON string that represents the yog in MongoDB Query Language
