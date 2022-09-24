@@ -30,7 +30,7 @@ A sample programs that demonstrate this retrieval and printing function is avail
 ## 6 Test Data
 For testing purposes, we have a CSV file containing the birth data of 39663 persons sourced from [Astro Databank Wiki](https://www.astro.com/astro-databank/Main_Page). In addition to the required data on date, time, place of birth the file also contains limited information about the Vocation of the persons. <br>
 ### Limited Testing
-The notebook []P21_45_06_SingleChartDetails](https://github.com/prithwis/parashar21/blob/main/P21_45_06_SingleChart_Details.ipynb) has the birth data of a few well known Indians and can be used to cast and analyse charts for these people. Additional data can be entered here to generate charts for any other person.
+The notebook [P21_45_06_SingleChartDetails](https://github.com/prithwis/parashar21/blob/main/P21_45_06_SingleChart_Details.ipynb) has the birth data of a few well known Indians and can be used to cast and analyse charts for these people. Additional data can be entered here to generate charts for any other person.
 
 
 
