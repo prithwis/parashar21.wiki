@@ -20,11 +20,17 @@ The JSON file that is created in the previous step is next loaded into a MongoDB
 
 ## 4 Retrieval of Data
 Horoscopes stored as JSON objects stored in the MongoDB database can be selectively retrieved using the query features of MongoDB query language
+### Retrieval of Charts with specific astrological Yogs
+[p21_45_04_YogFilter](https://github.com/prithwis/parashar21/blob/main/P21_45_04_YogFilter.ipynb) demonstrates how charts with specific Yogs can be filtered out from the database
 
 ## 5 Printing Reports
-Once the horoscopes are retrieved from the MongoDB they need to be parsed so that the data recovered can be printed in human readable format. The functions required for these functions are stored in p21utilsR.py <br><br>
-Two sample programs that demonstrate this retrieval and printing function are 
-* [P21_45_02_Pull_Print](https://github.com/prithwis/parashar21/blob/main/P21_45_02_Pull_Print.ipynb) that retrieves data from a remote,  hosted MongoDB instance  
-* [P21_45_02A_Pull_Print_StandAlone](https://github.com/prithwis/parashar21/blob/main/P21_45_02A_Pull_Print_StandAlone.ipynb) that installs a local MongoDB instance, loads data from a pre-built JSON file and then retrieves and prints charts
+Once the horoscopes are retrieved from the MongoDB they need to be parsed so that the data recovered can be printed in human readable format. The functions required for these functions are stored in p21utilsR.py <br>
+A sample programs that demonstrate this retrieval and printing function is available at [P21_45_02_Pull_Print](https://github.com/prithwis/parashar21/blob/main/P21_45_02_Pull_Print.ipynb) This retrieves data from a remote,  hosted MongoDB instance  
+
+## 6 Test Data
+For testing purposes, we have a CSV file containing the birth data of 39663 persons sourced from [Astro Databank Wiki](https://www.astro.com/astro-databank/Main_Page). In addition to the required data on date, time, place of birth the file also contains limited information about the Vocation of the persons. <br>
+### Limited Testing
+The notebook []P21_45_06_SingleChartDetails](https://github.com/prithwis/parashar21/blob/main/P21_45_06_SingleChart_Details.ipynb) has the birth data of a few well known Indians and can be used to cast and analyse charts for these people. Additional data can be entered here to generate charts for any other person.
+
 
 
