@@ -1,4 +1,5 @@
-This page contains the following functions <br>
+![](https://github.com/prithwis/parashar21/raw/main/images/p21-header-003.png)
+This file contains the following functions <br>
 ## C01_configSWE()
 Configures the Swiss Ephemeris with appropriate parameters, including the Ayanamsha. <br>
 ## C02_parsePersonData(P) 
