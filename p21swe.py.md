@@ -1,4 +1,4 @@
-![](https://github.com/prithwis/parashar21/raw/main/images/p21-header-003.png)
+![](https://github.com/prithwis/parashar21/raw/main/images/p21-header-003.png)<br>
 This file contains the following functions <br>
 ## C01_configSWE()
 Configures the Swiss Ephemeris with appropriate parameters, including the Ayanamsha. <br>
