@@ -1,3 +1,4 @@
+![](https://github.com/prithwis/parashar21/raw/main/images/p21-header-003.png) <br> <br>
 This file holds most of the major functions required to convert the basic horoscope into a rich JSON object. Some of the key functions are listed here. The rest can be deduced by looking at the code. <br> <br>
 These functions implement, or rather calculate the **PAC** or **Position-Aspect-Conjunct** data that is recommended by KNRao in his book, _Learn Hindu Astrology Easily_. <br>
 ## Long2Rashi(x)
