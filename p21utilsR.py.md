@@ -1,3 +1,4 @@
+![](https://github.com/prithwis/parashar21/raw/main/images/p21-header-003.png) <br> <br>
 Functions defined in this file are used for formatting and printing of horoscope data in human-readable format. The important functions are as follows :
 ## R511_parseChartData(c)
 This takes the JSON object retrieved from MongoDB and set the global variables that would be used to print reports.
